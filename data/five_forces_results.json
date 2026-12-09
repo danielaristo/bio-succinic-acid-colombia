@@ -5,46 +5,46 @@
    "Bargaining power of buyers": 3.5,
    "Bargaining power of suppliers": 2.75,
    "Threat of substitutes": 4.0,
-   "Rivalry among competitors": 4.25
+   "Rivalry among competitors": 4.0
   },
   "rank": [
-   "Rivalry among competitors",
    "Threat of substitutes",
+   "Rivalry among competitors",
    "Bargaining power of buyers",
    "Bargaining power of suppliers",
    "Threat of new entrants"
   ],
-  "p_same_top2": 0.6377,
+  "p_same_top2": 0.5602,
   "mc": {
    "Threat of new entrants": [
     2.0903579347853753,
     1.3027915110845203,
     3.110635581984785,
-    0.0003
+    0.0009
    ],
    "Bargaining power of buyers": [
     3.498557667980619,
     2.674175416153713,
     4.340274209595386,
-    0.0835
+    0.123
    ],
    "Bargaining power of suppliers": [
     2.746894241640838,
     1.7929807190160283,
     3.720274612538237,
-    0.0103
+    0.0165
    ],
    "Threat of substitutes": [
     3.977969132108428,
     3.089647093049779,
     4.726844211659652,
-    0.3189
+    0.4296
    ],
    "Rivalry among competitors": [
-    4.186140712014021,
-    3.407042897391915,
-    4.8893212052257535,
-    0.587
+    3.9740377118140016,
+    3.104672046544929,
+    4.741703205418202,
+    0.43
    ]
   },
   "oat": {
@@ -65,8 +65,8 @@
     4.25
    ],
    "Rivalry among competitors": [
-    4.0,
-    4.5
+    3.75,
+    4.25
    ]
   },
   "loo": {
@@ -87,7 +87,7 @@
     4.333333333333333
    ],
    "Rivalry among competitors": [
-    4.0,
+    3.6666666666666665,
     4.333333333333333
    ]
   }
@@ -96,48 +96,48 @@
   "base": {
    "Threat of new entrants": 2.25,
    "Bargaining power of buyers": 3.5,
-   "Bargaining power of suppliers": 3.5,
+   "Bargaining power of suppliers": 3.75,
    "Threat of substitutes": 4.5,
    "Rivalry among competitors": 1.75
   },
   "rank": [
    "Threat of substitutes",
-   "Bargaining power of buyers",
    "Bargaining power of suppliers",
+   "Bargaining power of buyers",
    "Threat of new entrants",
    "Rivalry among competitors"
   ],
-  "p_same_top2": 0.4986,
+  "p_same_top2": 0.5617,
   "mc": {
    "Threat of new entrants": [
     2.2950339437173883,
     1.4677847811783193,
     3.2251440644482487,
-    0.0004
+    0.0001
    ],
    "Bargaining power of buyers": [
     3.514220741474019,
     2.5085008955626056,
     4.467809009928011,
-    0.0952
+    0.0879
    ],
    "Bargaining power of suppliers": [
-    3.4632549440812355,
-    2.3732786751688826,
-    4.43634692804735,
-    0.087
+    3.705653338437492,
+    2.7943068040128867,
+    4.541355873938707,
+    0.1315
    ],
    "Threat of substitutes": [
     4.402583026767475,
     3.6451478215989224,
     4.976599054998053,
-    0.8172
+    0.7804
    ],
    "Rivalry among competitors": [
     1.8415321441678378,
     1.1475912995270934,
     2.7680708923863877,
-    0.0002
+    0.0001
    ]
   },
   "oat": {
@@ -150,8 +150,8 @@
     3.75
    ],
    "Bargaining power of suppliers": [
-    3.25,
-    3.75
+    3.5,
+    4.0
    ],
    "Threat of substitutes": [
     4.25,
@@ -172,7 +172,7 @@
     4.0
    ],
    "Bargaining power of suppliers": [
-    3.0,
+    3.3333333333333335,
     4.0
    ],
    "Threat of substitutes": [
@@ -306,9 +306,9 @@
     "Available but seasonal or contested",
     "Scarce feedstock with no alternatives",
     2,
-    2,
+    3,
     "Glucose and sugars are widely traded; residual biomass is a growing option",
-    "Palm oil residues, sugarcane bagasse (about 6.6 million t in 2025) and molasses, and marketplace organic waste are abundant",
+    "Palm oil residues, sugarcane bagasse (about 6.6 million t in 2025, already used for paper and energy), molasses and marketplace organic waste are available but partly used",
     "Fedepalma (2024); Asocaña (2026); MinAmbiente and MinAgricultura (2022)"
    ],
    [
@@ -405,11 +405,11 @@
     "Fast growth (> 10%/year)",
     "Moderate growth (3-10%/year)",
     "Stagnant or declining market",
-    4,
+    3,
     2,
-    "Consolidation: capacity installed in 2010-2018 is historical or nominal",
+    "Global market growing about 6.7% a year (Silva et al., 2025), while supply has consolidated: capacity installed in 2010-2018 is historical or nominal",
     "Average annual Colombian imports rose from about 450 t in 2013-2017 to about 1,040 t in 2023-2025",
-    "Company profiles; Trade Map (Table 5)"
+    "Silva et al. (2025); company profiles; Trade Map (Table 5)"
    ],
    [
     "R3",
