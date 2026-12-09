@@ -1,0 +1,51 @@
+ARTÍCULO ÁCIDO SUCCÍNICO — ECUACIONES DE BÚSQUEDA (v1, 2026-12-08)
+Objetivo: literatura revisada por pares sobre la dimensión económica, de mercado,
+ambiental y de política del ácido succínico (bio y petroquímico).
+
+=====================================================================
+SCOPUS (Advanced search)
+=====================================================================
+TITLE-ABS-KEY ( "succinic acid" OR "bio-succinic" OR biosuccinic OR "butanedioic acid" )
+AND TITLE-ABS-KEY ( "techno-economic*" OR technoeconomic* OR "economic analys*"
+  OR "economic assessment*" OR "economic evaluation*" OR "economic feasibility"
+  OR "economic viability" OR "production cost*" OR "minimum selling price"
+  OR market* OR commerciali* OR "industrial scale" OR "scale-up"
+  OR "life cycle assessment" OR "life-cycle assessment" OR LCA
+  OR "greenhouse gas*" OR "carbon footprint" OR "supply chain*" OR "value chain*"
+  OR bioeconom* OR polic* OR "business model*" )
+AND PUBYEAR > 1999
+AND DOCTYPE ( ar OR re )
+AND LANGUAGE ( english OR spanish )
+
+=====================================================================
+WEB OF SCIENCE CORE COLLECTION (Advanced search)
+=====================================================================
+TS=("succinic acid" OR "bio-succinic" OR biosuccinic OR "butanedioic acid")
+AND TS=("techno-economic*" OR technoeconomic* OR "economic analys*"
+  OR "economic assessment*" OR "economic evaluation*" OR "economic feasibility"
+  OR "economic viability" OR "production cost*" OR "minimum selling price"
+  OR market* OR commerciali* OR "industrial scale" OR "scale-up"
+  OR "life cycle assessment" OR "life-cycle assessment" OR LCA
+  OR "greenhouse gas*" OR "carbon footprint" OR "supply chain*" OR "value chain*"
+  OR bioeconom* OR polic* OR "business model*")
+AND PY=(2000-2026)
+AND DT=(Article OR Review)
+AND LA=(English OR Spanish)
+
+=====================================================================
+SI SALEN DEMASIADOS REGISTROS (> 1.500 en Scopus)
+=====================================================================
+Restringir el bloque 1 al título:
+  Scopus: TITLE ( "succinic acid" OR "bio-succinic" OR biosuccinic OR "butanedioic acid" )
+  WoS:    TI=("succinic acid" OR "bio-succinic" OR biosuccinic OR "butanedioic acid")
+El bloque 2 y los filtros se mantienen igual.
+
+=====================================================================
+EXPORTACIÓN
+=====================================================================
+WoS:    Full Record and Cited References, texto plano (savedrecs), lotes de 500.
+Scopus: CSV con todos los campos (incluye resumen, palabras clave y referencias).
+Registrar fecha de búsqueda y número de resultados de cada base (para PRISMA).
+
+Fecha de búsqueda WoS: 2026-12-08   Resultados: 670 (446 duplicados con Scopus; 224 exclusivos)
+Fecha de búsqueda Scopus: 2026-12-08   Resultados: 795 (ecuación amplia, sin restringir a título)
