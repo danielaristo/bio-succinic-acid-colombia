@@ -7,9 +7,12 @@ Data and code supporting the article *"Entering the bio-based succinic acid mark
 | Folder / file | Description |
 |---|---|
 | `search/search_strings_2026-12-08.txt` | Search strings for Scopus and Web of Science Core Collection (search date: 8 December 2026). |
-| `data/screening_records_2026-12-08.csv` | The 1,019 unique records after deduplication, with screening decision (include/exclude) and reason. 155 records were included. |
-| `data/evidence_matrix_155_studies.csv` | Directed content analysis of the 155 included studies: presence (1) or absence (0) of evidence for six driver categories (I1–I6) and six restraint categories (R1–R6). |
-| `data/evidence_weighting_2026-12-08.xlsx` | Weight of evidence by category, evolution over time, coding matrix, validation results (agreement and Cohen's kappa) and codebook with the regular expressions used. |
+| `data/screening_records_2026-12-08.csv` | The 1,019 unique records after deduplication, with the initial screening decision and reason (155 suggested for inclusion) and the final decision after the authors' review (138 included). |
+| `data/final_corpus_138_coding_matrix.csv` | Directed content analysis of the 138 studies in the final corpus: presence (1) or absence (0) of evidence for six driver categories (I1–I6) and six restraint categories (R1–R6). |
+| `data/human_review_decisions.json` | The authors' review of the 155 records suggested for inclusion (20 excluded) and of a random sample of 50 excluded records (3 added), with borderline cases flagged. |
+| `data/validation_blind_coding_25.csv` | Codes of the independent validation sample (n = 25): blind coding by one author, the dictionary and the AI-assisted parallel coding. |
+| `data/final_corpus_summary.json` | Counts, weights of evidence, evolution over time and PRISMA numbers of the final corpus. |
+| `data/evidence_weighting_final_138.xlsx` | Weight of evidence by category, evolution over time and coding matrix of the final corpus. |
 | `data/five_forces_rubric.xlsx` | Anchored scoring rubric for Porter's five forces (20 indicators), indicator scores for the global market and for a Colombian entrant, sensitivity analysis and a blank form for a second rater. |
 | `data/five_forces_results.json` | Force scores and sensitivity analysis results (one-at-a-time, leave-one-out and Monte Carlo, 10,000 draws, seed 2026). |
 | `data/colombia_imports_hs291719_by_period_tonnes.csv` | Colombian imports under HS subheading 291719 by origin and period, 2003–2025 (tonnes), with Herfindahl–Hirschman index. |
@@ -23,7 +26,8 @@ Column names and some labels in the spreadsheets are in Spanish; category codes 
 |---|---|
 | `fusion.py`, `combinar.py` | Merge Scopus and Web of Science exports; remove duplicates by DOI and normalized title. |
 | `precribado.py`, `ajuste_manual.py`, `excel.py` | Rule-based pre-screening, manual adjustments and screening workbook. |
-| `codificar.py`, `excel_evidencia.py` | Dictionary-based coding of the 155 included studies and evidence workbook. |
+| `codificar.py`, `excel_evidencia.py` | Dictionary-based coding (regular expressions in `CODEBOOK`) and the first evidence workbook. |
+| `corpus_final.py` | Builds the final corpus (155 − 20 + 3 = 138), recodes it and recomputes weights, evolution and PRISMA counts. |
 | `manual_muestra.py`, `manual_holdout.py`, `validar2.py` | Manual codes of the training (n = 30, seed 2026) and independent validation (n = 25, seed 77) samples, and agreement/kappa. |
 | `rubrica_porter.py` | Five forces rubric, scores and sensitivity analysis. |
 | `revision_humana.py`, `revision_resultados.py` | Human review workbook (blind coding, inclusion check, sample of exclusions) and agreement statistics. |

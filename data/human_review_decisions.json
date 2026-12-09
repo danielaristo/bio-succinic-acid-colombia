@@ -1,0 +1,1096 @@
+{
+ "inclusion_review_155": {
+  "1": {
+   "id": "S206",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "2": {
+   "id": "S110",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "3": {
+   "id": "S141",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Puramente técnico: transcriptómica, cepas y co-utilización de azúcares."
+  },
+  "4": {
+   "id": "S145",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "5": {
+   "id": "S169",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "6": {
+   "id": "S183",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "7": {
+   "id": "S308",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "8": {
+   "id": "S311",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "El producto es el ácido málico; el AS solo aparece como subproducto detectado."
+  },
+  "9": {
+   "id": "S343",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "10": {
+   "id": "S406",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "11": {
+   "id": "S457",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "12": {
+   "id": "S112",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "13": {
+   "id": "S128",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "14": {
+   "id": "S15",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "15": {
+   "id": "S2",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "16": {
+   "id": "S20",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Revisión de ingeniería metabólica y biología sintética, sin dimensión económica ni ambiental."
+  },
+  "17": {
+   "id": "S204",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "18": {
+   "id": "S21",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "19": {
+   "id": "S264",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de ingeniería metabólica en levaduras; solo menciona de pasada la viabilidad económica y la huella ecológica."
+  },
+  "20": {
+   "id": "S276",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "21": {
+   "id": "S289",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "22": {
+   "id": "S339",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "23": {
+   "id": "S385",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "24": {
+   "id": "S411",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "25": {
+   "id": "S494",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "26": {
+   "id": "S52",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "27": {
+   "id": "S142",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "28": {
+   "id": "S151",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "29": {
+   "id": "S229",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "30": {
+   "id": "S262",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "31": {
+   "id": "S269",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "32": {
+   "id": "S363",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de producción con A. succinogenes; costo y dependencia del petróleo solo como motivación."
+  },
+  "33": {
+   "id": "S38",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "34": {
+   "id": "S384",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "35": {
+   "id": "S417",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "36": {
+   "id": "S5",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de producción microbiana con residuos; sin análisis económico propio."
+  },
+  "37": {
+   "id": "S92",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "38": {
+   "id": "S108",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "39": {
+   "id": "S119",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "40": {
+   "id": "S131",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "41": {
+   "id": "S203",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "42": {
+   "id": "S205",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "43": {
+   "id": "S240",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "44": {
+   "id": "S263",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "45": {
+   "id": "S275",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "46": {
+   "id": "S322",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": "Dudoso resuelto: el resumen nombra el AS entre los coproductos prometedores por bajas emisiones (resultado propio) → incluir (límite)."
+  },
+  "47": {
+   "id": "S327",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "48": {
+   "id": "S338",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "49": {
+   "id": "S355",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "50": {
+   "id": "S368",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "51": {
+   "id": "S404",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "52": {
+   "id": "S407",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": "Dudoso resuelto: el resumen nombra el AS entre los productos preferidos según los análisis tecnoeconómicos → incluir (límite)."
+  },
+  "53": {
+   "id": "S441",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "54": {
+   "id": "S111",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "55": {
+   "id": "S139",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "56": {
+   "id": "S150",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "57": {
+   "id": "S180",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de residuos de yuca; el AS es solo uno de varios productos listados, sin resultados propios."
+  },
+  "58": {
+   "id": "S230",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "59": {
+   "id": "S244",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "60": {
+   "id": "S266",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "61": {
+   "id": "S267",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de pan desechado con muchos productos; el AS no se analiza en su dimensión económica o ambiental."
+  },
+  "62": {
+   "id": "S341",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "63": {
+   "id": "S386",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "64": {
+   "id": "S418",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": "Dudoso resuelto: el resumen usa el AS como ejemplo de commodity para la integración de TEA y ACV a distintos TRL → incluir (límite)."
+  },
+  "65": {
+   "id": "S442",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "66": {
+   "id": "S466",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "67": {
+   "id": "S478",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "68": {
+   "id": "S184",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "69": {
+   "id": "S198",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "70": {
+   "id": "S287",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "71": {
+   "id": "S331",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "72": {
+   "id": "S372",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "73": {
+   "id": "S426",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "74": {
+   "id": "S435",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de purificación por membranas; foco técnico, costos cualitativos."
+  },
+  "75": {
+   "id": "S453",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "76": {
+   "id": "S483",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "77": {
+   "id": "S500",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "78": {
+   "id": "W120",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "79": {
+   "id": "W87",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Revisión de corrientes de digestión anaerobia que no menciona el AS."
+  },
+  "80": {
+   "id": "S115",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "81": {
+   "id": "S146",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "82": {
+   "id": "S154",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "83": {
+   "id": "S17",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión general de químicos renovables; AS solo como uno de varios."
+  },
+  "84": {
+   "id": "S215",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "85": {
+   "id": "S23",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "86": {
+   "id": "S231",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "87": {
+   "id": "S300",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de membranas, foco técnico."
+  },
+  "88": {
+   "id": "S302",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "89": {
+   "id": "S316",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": "Dudoso resuelto: el resumen indica que la biorrefinería cubriría 25 % de la demanda mundial de AS (resultado propio) → incluir (límite)."
+  },
+  "90": {
+   "id": "S319",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "91": {
+   "id": "S413",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "92": {
+   "id": "S46",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "93": {
+   "id": "S237",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "94": {
+   "id": "S310",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "95": {
+   "id": "S326",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "96": {
+   "id": "S352",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: viabilidad económica solo como motivación; resultados de fermentación."
+  },
+  "97": {
+   "id": "S391",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "98": {
+   "id": "S546",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "99": {
+   "id": "S71",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "100": {
+   "id": "S754",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: resultados de fraccionamiento y fermentación, sin análisis económico."
+  },
+  "101": {
+   "id": "S528",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "102": {
+   "id": "S532",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "103": {
+   "id": "S586",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "104": {
+   "id": "S594",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "105": {
+   "id": "S616",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Biorrefinería para combustible de aviación; el resumen no menciona el AS como foco (solo como mejora tecnológica menor)."
+  },
+  "106": {
+   "id": "S631",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "107": {
+   "id": "S651",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión amplia de residuos agroindustriales; AS una de varias plataformas."
+  },
+  "108": {
+   "id": "S690",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "109": {
+   "id": "S698",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "110": {
+   "id": "S710",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "111": {
+   "id": "S793",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "112": {
+   "id": "S502",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "113": {
+   "id": "S557",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": "Dudoso resuelto: el resumen indica que el portafolio óptimo se basa en AS y ácido láctico → incluir (límite)."
+  },
+  "114": {
+   "id": "S570",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión de materias primas; comercialización solo como motivación."
+  },
+  "115": {
+   "id": "S577",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "116": {
+   "id": "S676",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "117": {
+   "id": "S694",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "118": {
+   "id": "S730",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "119": {
+   "id": "S758",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": "Dudoso resuelto: el resumen indica que la solución óptima se basa en AS y ácido láctico → incluir (límite)."
+  },
+  "120": {
+   "id": "S773",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "121": {
+   "id": "W118",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "122": {
+   "id": "S506",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "123": {
+   "id": "S541",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "124": {
+   "id": "S548",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "125": {
+   "id": "S553",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "126": {
+   "id": "S606",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "127": {
+   "id": "S691",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "128": {
+   "id": "S692",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": "Dudoso resuelto: el AS es una de las dos rutas de caso de estudio del marco → incluir (límite)."
+  },
+  "129": {
+   "id": "S712",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "130": {
+   "id": "S771",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "131": {
+   "id": "W104",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Dudoso, se inclina a excluir: revisión técnica de A. succinogenes; la integración en biorrefinerías es solo una perspectiva."
+  },
+  "132": {
+   "id": "S588",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "133": {
+   "id": "S547",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "134": {
+   "id": "S566",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "135": {
+   "id": "S618",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "136": {
+   "id": "S635",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "137": {
+   "id": "S711",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Excluido por el autor: el AS aparece solo como ejemplo en una lista de bloques de construcción."
+  },
+  "138": {
+   "id": "S535",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "139": {
+   "id": "S614",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "140": {
+   "id": "S652",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "141": {
+   "id": "S718",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "142": {
+   "id": "S727",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "143": {
+   "id": "S707",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "144": {
+   "id": "S766",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "145": {
+   "id": "S583",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "146": {
+   "id": "S598",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "147": {
+   "id": "S615",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "148": {
+   "id": "S626",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "149": {
+   "id": "S520",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  },
+  "150": {
+   "id": "S585",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "151": {
+   "id": "S621",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "152": {
+   "id": "S775",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "153": {
+   "id": "S689",
+   "decision": "Excluir",
+   "limite": false,
+   "motivo": "Optimización de cultivo con cepa modificada; escalamiento a 7 L, sin dimensión económica ni ambiental."
+  },
+  "154": {
+   "id": "S785",
+   "decision": "Incluir",
+   "limite": false,
+   "motivo": ""
+  },
+  "155": {
+   "id": "S789",
+   "decision": "Incluir",
+   "limite": true,
+   "motivo": ""
+  }
+ },
+ "exclusion_sample_50": {
+  "1": {
+   "id": "S281",
+   "decision": "Excluir"
+  },
+  "2": {
+   "id": "W183",
+   "decision": "Excluir"
+  },
+  "3": {
+   "id": "S560",
+   "decision": "Excluir"
+  },
+  "4": {
+   "id": "W75",
+   "decision": "Excluir"
+  },
+  "5": {
+   "id": "W71",
+   "decision": "Excluir"
+  },
+  "6": {
+   "id": "S726",
+   "decision": "Excluir"
+  },
+  "7": {
+   "id": "S100",
+   "decision": "Excluir"
+  },
+  "8": {
+   "id": "S57",
+   "decision": "Excluir"
+  },
+  "9": {
+   "id": "S678",
+   "decision": "Incluir"
+  },
+  "10": {
+   "id": "W158",
+   "decision": "Excluir"
+  },
+  "11": {
+   "id": "W61",
+   "decision": "Excluir"
+  },
+  "12": {
+   "id": "S53",
+   "decision": "Excluir"
+  },
+  "13": {
+   "id": "S359",
+   "decision": "Excluir"
+  },
+  "14": {
+   "id": "S324",
+   "decision": "Excluir"
+  },
+  "15": {
+   "id": "S395",
+   "decision": "Excluir"
+  },
+  "16": {
+   "id": "W135",
+   "decision": "Excluir"
+  },
+  "17": {
+   "id": "S223",
+   "decision": "Incluir"
+  },
+  "18": {
+   "id": "S682",
+   "decision": "Excluir"
+  },
+  "19": {
+   "id": "S271",
+   "decision": "Excluir"
+  },
+  "20": {
+   "id": "W212",
+   "decision": "Excluir"
+  },
+  "21": {
+   "id": "S121",
+   "decision": "Excluir"
+  },
+  "22": {
+   "id": "S617",
+   "decision": "Excluir"
+  },
+  "23": {
+   "id": "S795",
+   "decision": "Excluir"
+  },
+  "24": {
+   "id": "S625",
+   "decision": "Excluir"
+  },
+  "25": {
+   "id": "S87",
+   "decision": "Excluir"
+  },
+  "26": {
+   "id": "S34",
+   "decision": "Excluir"
+  },
+  "27": {
+   "id": "W98",
+   "decision": "Excluir"
+  },
+  "28": {
+   "id": "S241",
+   "decision": "Excluir"
+  },
+  "29": {
+   "id": "S736",
+   "decision": "Excluir"
+  },
+  "30": {
+   "id": "S531",
+   "decision": "Excluir"
+  },
+  "31": {
+   "id": "W100",
+   "decision": "Excluir"
+  },
+  "32": {
+   "id": "S49",
+   "decision": "Excluir"
+  },
+  "33": {
+   "id": "S701",
+   "decision": "Excluir"
+  },
+  "34": {
+   "id": "W5",
+   "decision": "Incluir"
+  },
+  "35": {
+   "id": "S555",
+   "decision": "Excluir"
+  },
+  "36": {
+   "id": "S605",
+   "decision": "Excluir"
+  },
+  "37": {
+   "id": "S596",
+   "decision": "Excluir"
+  },
+  "38": {
+   "id": "S77",
+   "decision": "Excluir"
+  },
+  "39": {
+   "id": "S297",
+   "decision": "Excluir"
+  },
+  "40": {
+   "id": "W18",
+   "decision": "Excluir"
+  }
+ }
+}

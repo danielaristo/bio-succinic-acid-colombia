@@ -1,0 +1,199 @@
+{
+ "n_final": 138,
+ "n_removed": 20,
+ "n_added": 3,
+ "added_ids": [
+  "S678",
+  "S223",
+  "W5"
+ ],
+ "removed_ids": [
+  "S141",
+  "S311",
+  "S20",
+  "S264",
+  "S363",
+  "S5",
+  "S180",
+  "S267",
+  "S435",
+  "W87",
+  "S17",
+  "S300",
+  "S352",
+  "S754",
+  "S616",
+  "S651",
+  "S570",
+  "W104",
+  "S711",
+  "S689"
+ ],
+ "types": {
+  "Article": 118,
+  "Review": 20
+ },
+ "both_databases": 120,
+ "weights": {
+  "I1 Político-institucional": [
+   17,
+   12.3
+  ],
+  "I2 Disponibilidad de biomasa": [
+   103,
+   74.6
+  ],
+  "I3 Demanda de químicos sostenibles": [
+   40,
+   29.0
+  ],
+  "I4 Tecnológicos": [
+   40,
+   29.0
+  ],
+  "I5 Ambiental": [
+   86,
+   62.3
+  ],
+  "I6 Económico-social": [
+   81,
+   58.7
+  ],
+  "R1 Infraestructura y logística": [
+   33,
+   23.9
+  ],
+  "R2 Costos": [
+   92,
+   66.7
+  ],
+  "R3 Competencia petroquímica": [
+   56,
+   40.6
+  ],
+  "R4 Brecha tecnológica": [
+   27,
+   19.6
+  ],
+  "R5 Marco regulatorio y estándares": [
+   8,
+   5.8
+  ],
+  "R6 Percepción y aceptación del mercado": [
+   5,
+   3.6
+  ]
+ },
+ "evolution_periods": [
+  "≤2014",
+  "2015-2019",
+  "2020-2024",
+  "2025-2026*"
+ ],
+ "evolution_n": [
+  22,
+  35,
+  59,
+  22
+ ],
+ "evolution_pct": {
+  "I1 Político-institucional": [
+   0.0,
+   11.4,
+   13.6,
+   22.7
+  ],
+  "I2 Disponibilidad de biomasa": [
+   54.5,
+   74.3,
+   79.7,
+   81.8
+  ],
+  "I3 Demanda de químicos sostenibles": [
+   31.8,
+   20.0,
+   32.2,
+   31.8
+  ],
+  "I4 Tecnológicos": [
+   36.4,
+   28.6,
+   23.7,
+   36.4
+  ],
+  "I5 Ambiental": [
+   45.5,
+   62.9,
+   66.1,
+   68.2
+  ],
+  "I6 Económico-social": [
+   63.6,
+   45.7,
+   62.7,
+   63.6
+  ],
+  "R1 Infraestructura y logística": [
+   13.6,
+   28.6,
+   20.3,
+   36.4
+  ],
+  "R2 Costos": [
+   68.2,
+   57.1,
+   76.3,
+   54.5
+  ],
+  "R3 Competencia petroquímica": [
+   45.5,
+   37.1,
+   45.8,
+   27.3
+  ],
+  "R4 Brecha tecnológica": [
+   13.6,
+   11.4,
+   22.0,
+   31.8
+  ],
+  "R5 Marco regulatorio y estándares": [
+   0.0,
+   5.7,
+   10.2,
+   0.0
+  ],
+  "R6 Percepción y aceptación del mercado": [
+   4.5,
+   8.6,
+   1.7,
+   0.0
+  ]
+ },
+ "prisma": {
+  "identified": 1465,
+  "duplicates": 446,
+  "screened": 1019,
+  "excluded_total": 881,
+  "de_paso": 550,
+  "tecnico": 154,
+  "fuera": 156,
+  "retractado": 1,
+  "removed_after_review": 20,
+  "included": 138
+ },
+ "exclusion_sample": {
+  "n": 50,
+  "would_include": 3,
+  "pct": 6.0,
+  "ci95": [
+   2.1,
+   16.2
+  ],
+  "implied_range": [
+   18,
+   140
+  ]
+ },
+ "limit_cases": 32
+}
